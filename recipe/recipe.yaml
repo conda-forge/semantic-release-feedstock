@@ -1,5 +1,5 @@
 context:
-  version: "26.0.2"
+  version: "26.0.3"
 
 package:
   name: semantic-release
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/semantic-release/-/semantic-release-${{ version }}.tgz
-  sha256: e45f37ecbbc2dfcba5d65105080a18bd920c6ff96d6e3d3742a2c015c4045fa2
+  sha256: 82ed22694012dec0fbce4142d71810e57ae31b72ee3f7e3a64c28fdb104e0080
 
 build:
   number: 0
